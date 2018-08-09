@@ -7,3 +7,5 @@ explicit kernel configs. First QEMU copy, then our tweaks. To enable build kerne
 Linux `__builtin_expect` make test with gem5 https://stackoverflow.com/questions/7346929/why-do-we-use-builtin-expect-when-a-straightforward-way-is-to-use-if-else/31540623#31540623
 
 data.cli: instead of CLI vars, use a file with common_config= value, will be saner.
+
+restore latest gem5 checkpoint by timestamp
