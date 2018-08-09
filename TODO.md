@@ -4,4 +4,4 @@ set_common_vars don't pass infinitely many vars, just use them from env directly
 
 move all packages... into packages/
 
-explicit kernel configs. First QEMU copy, then our tweaks.
+explicit kernel configs. First QEMU copy, then our tweaks. To enable build kernel without buildroot.
