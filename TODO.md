@@ -11,3 +11,5 @@ Linux `__builtin_expect` make test with gem5 https://stackoverflow.com/questions
 get rid of file and qemuga in guest image, which will greatly reduce their sizes, and we never use that functionality
 
 build qemu and gem5 manually, without going through buildroot. It adds basically nothing for host utilities, especially for EXTERNAL repos, and it makes it harder for us to make minimal bug reports saying "I built like this".
+
+`do-release`: get github release upload working through curl API, see code comment.
