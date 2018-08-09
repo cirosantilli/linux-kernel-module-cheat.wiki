@@ -8,4 +8,4 @@ Linux `__builtin_expect` make test with gem5 https://stackoverflow.com/questions
 
 data.cli: instead of CLI vars, use a file with common_config= value, will be saner.
 
-restore latest gem5 checkpoint by timestamp. add that tip to the section about running gem5 benchmarks
+restore latest gem5 checkpoint by timestamp. add that tip to the section about running gem5 benchmarks, and likely anywhere else that uses `-r 1`.
