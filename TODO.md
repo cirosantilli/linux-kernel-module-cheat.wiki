@@ -7,3 +7,7 @@ explicit kernel configs. First QEMU copy, then our tweaks. To enable build kerne
 move all packages... into packages/
 
 Linux `__builtin_expect` make test with gem5 https://stackoverflow.com/questions/7346929/why-do-we-use-builtin-expect-when-a-straightforward-way-is-to-use-if-else/31540623#31540623
+
+get rid of file and qemuga in guest image, which will greatly reduce their sizes, and we never use that functionality
+
+build qemu and gem5 manually, without going through buildroot. It adds basically nothing for host utilities, especially for EXTERNAL repos, and it makes it harder for us to make minimal bug reports saying "I built like this".
