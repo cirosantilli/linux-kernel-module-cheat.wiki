@@ -1,4 +1,4 @@
-Docker or some other setup for the Ubuntu image.
+Docker or some other setup for the Ubuntu image. https://stackoverflow.com/questions/37906425/booting-gem5-x86-ubuntu-full-system-simulation
 
 set_common_vars don't pass infinitely many vars, just use them from env directly. And rename everything properly.
 
