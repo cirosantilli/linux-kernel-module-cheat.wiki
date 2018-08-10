@@ -14,4 +14,4 @@ build qemu and gem5 manually, without going through buildroot. It adds basically
 
 `do-release`: get github release upload working through curl API, see code comment.
 
-grep output to see if we are panicking after: https://github.com/cirosantilli/linux-kernel-module-cheat/tree/13e0ea78015401c538de2515ac4ffc555a8cd78c#exit-emulator-on-panic
+grep output to see if we are panicking and exit 1 after: https://github.com/cirosantilli/linux-kernel-module-cheat/tree/13e0ea78015401c538de2515ac4ffc555a8cd78c#exit-emulator-on-panic
