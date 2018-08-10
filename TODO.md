@@ -13,3 +13,5 @@ get rid of file and qemuga in guest image, which will greatly reduce image sizes
 build qemu and gem5 manually, without going through buildroot. It adds basically nothing for host utilities, especially for EXTERNAL repos, and it makes it harder for us to make minimal bug reports saying "I built like this".
 
 `do-release`: get github release upload working through curl API, see code comment.
+
+grep output to see if we are panicking after: https://github.com/cirosantilli/linux-kernel-module-cheat/tree/13e0ea78015401c538de2515ac4ffc555a8cd78c#exit-emulator-on-panic
