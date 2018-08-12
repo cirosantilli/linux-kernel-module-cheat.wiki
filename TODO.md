@@ -1,5 +1,3 @@
-restore latest gem5 checkpoint by timestamp. add that tip to the section about running gem5 benchmarks, and likely anywhere else that uses `-r 1`.
-
 Docker or some other setup for the Ubuntu image. https://stackoverflow.com/questions/37906425/booting-gem5-x86-ubuntu-full-system-simulation
 
 explicit kernel configs. First QEMU copy, then our tweaks. To enable build kernel without buildroot. Also look into kernel modules.
