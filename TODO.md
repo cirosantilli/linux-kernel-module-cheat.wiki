@@ -1,3 +1,9 @@
+minimize getting started, keep only most crucial techniques there, even if it means duplicating sections with more complete sections outside. Link to those more complete sections. Use `-a x86_64` on first command to emphasize arch.
+
+move *-usage to main README and put link on the script -h as done for `runtc`
+
+factor out `./getvar` common option actions in `common` with helper function and getopt var
+
 Docker or some other setup for the Ubuntu image. https://stackoverflow.com/questions/37906425/booting-gem5-x86-ubuntu-full-system-simulation
 
 explicit kernel configs. First QEMU copy, then our tweaks. To enable build kernel without buildroot. Also look into kernel modules.
@@ -11,5 +17,3 @@ get rid of file and qemuga in guest image, which will greatly reduce image sizes
 build qemu and gem5 manually, without going through buildroot. It adds basically nothing for host utilities, especially for EXTERNAL repos, and it makes it harder for us to make minimal bug reports saying "I built like this".
 
 `do-release`: get github release upload working through curl API, see code comment.
-
-minimize getting started, keep only most crucial techniques there, even if it means duplicating sections with more complete sections outside. Link to those more complete sections.
