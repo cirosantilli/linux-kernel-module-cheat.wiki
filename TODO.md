@@ -1,7 +1,5 @@
 minimize getting started, keep only most crucial techniques there, even if it means duplicating sections with more complete sections outside. Link to those more complete sections. Use `-a x86_64` on first command to emphasize arch.
 
-move *-usage to main README and put link on the script -h as done for `runtc`
-
 factor out `./getvar` common option actions in `common` with helper function and getopt var
 
 Docker or some other setup for the Ubuntu image. https://stackoverflow.com/questions/37906425/booting-gem5-x86-ubuntu-full-system-simulation
