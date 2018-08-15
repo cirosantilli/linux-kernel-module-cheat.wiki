@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2018-08-14 https://lkml.org/lkml/2018/8/14/774 | https://web.archive.org/web/20180815080500/https://lkml.org/lkml/2018/8/14/774 Upstreaming module init examples to TODO Linux kernel itself? I'm confused, no such evmtests folder in kernel.
 - 2018-06-01 https://blog.rpis.ec/2018/08/realworld-quals-2018-scsi.html | http://web.archive.org/web/20180806082051/https://blog.rpis.ec/2018/08/realworld-quals-2018-scsi.html links to our QEMU EDU driver.
 - 2018-07-06 http://labsyouth.cybozu.com/o/ag.cgi | https://en.wikipedia.org/wiki/Cybozu | Some young person recruitment thing? https://translate.google.com/translate?sl=auto&tl=en&js=y&prev=_t&hl=en&ie=UTF-8&u=http%3A%2F%2Flabs.cybozu.co.jp%2Fyouth%2Frequirements.html&edit-text=
 - 2018-03-03 http://www.importnew.com/28210.html
