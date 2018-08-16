@@ -13,3 +13,5 @@ get rid of file and qemuga in guest image, which will greatly reduce image sizes
 build qemu and gem5 manually, without going through buildroot. It adds basically nothing for host utilities, especially for EXTERNAL repos, and it makes it harder for us to make minimal bug reports saying "I built like this".
 
 `do-release`: get github release upload working through curl API, see code comment.
+
+`data/readfile` does not work when running multiple simultaneous gem5 instances. Instead, we should pass the contents of `readfile` as a arguement to `./run`, and put one readfile for each run_dir.
