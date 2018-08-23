@@ -17,3 +17,5 @@ build qemu and gem5 manually, without going through buildroot. It adds basically
 `data/readfile` does not work when running multiple simultaneous gem5 instances. Instead, we should pass the contents of `readfile` as a arguement to `./run`, and put one readfile for each run_dir.
 
 Do a Linux kernel config bisection detailed example with `ktest`, possibly copy setup from: https://github.com/satoru-takeuchi/elkdat
+
+Refactor scripts to use Python instead of Bash. Argument parsing has become unmaintainable.
