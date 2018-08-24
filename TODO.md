@@ -19,3 +19,5 @@ build qemu and gem5 manually, without going through buildroot. It adds basically
 Do a Linux kernel config bisection detailed example with `ktest`, possibly copy setup from: https://github.com/satoru-takeuchi/elkdat
 
 Refactor scripts to use Python instead of Bash. Argument parsing has become unmaintainable.
+
+Decouple port selection from directory selection when using -n, use two separate flags.
