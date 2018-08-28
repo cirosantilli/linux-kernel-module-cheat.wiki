@@ -21,3 +21,5 @@ Do a Linux kernel config bisection detailed example with `ktest`, possibly copy 
 Refactor scripts to use Python instead of Bash. Argument parsing has become unmaintainable.
 
 Decouple port selection from directory selection when using -n, use two separate flags. Otherwise, if you run, checkpoint, start another, then you can't restore gem5 (needs new port but old checkpoint dir).
+
+debug build for QEMU, gem5 already exists with `-t debug`
