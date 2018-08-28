@@ -23,3 +23,5 @@ Refactor scripts to use Python instead of Bash. Argument parsing has become unma
 Decouple port selection from directory selection when using -n, use two separate flags. Otherwise, if you run, checkpoint, start another, then you can't restore gem5 (needs new port but old checkpoint dir).
 
 debug build for QEMU, gem5 already exists with `-t debug`
+
+go nuts and get xen running on QEMU with buildroot guests, failed attempt: http://mgalgs.github.io/2012/03/12/running-xen-under-qemu.html
