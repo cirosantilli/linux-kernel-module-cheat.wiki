@@ -25,3 +25,5 @@ Decouple port selection from directory selection when using -n, use two separate
 debug build for QEMU, gem5 already exists with `-t debug`
 
 go nuts and get xen running on QEMU with buildroot guests, failed attempt: http://mgalgs.github.io/2012/03/12/running-xen-under-qemu.html
+
+`./build --debug` and `./run --debug-build` as aliases to `-e debug -t debug`, use case too common.
