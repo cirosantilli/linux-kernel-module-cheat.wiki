@@ -31,3 +31,5 @@ go nuts and get xen running on QEMU with buildroot guests, failed attempt: http:
 benchmark gem5.fast
 
 python: trace-boot, allow taking ALL run options, just set some defaults differently
+
+gem5: expose running the tests: `scons build/ARM/tests/opt/quick/se`, etc. 
