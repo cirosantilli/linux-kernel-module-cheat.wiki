@@ -29,3 +29,5 @@ go nuts and get xen running on QEMU with buildroot guests, failed attempt: http:
 `./build --debug` and `./run --debug-build` as aliases to `-e debug -t debug`, use case too common.
 
 benchmark gem5.fast
+
+python: trace-boot, allow taking ALL run options, just set some defaults differently
