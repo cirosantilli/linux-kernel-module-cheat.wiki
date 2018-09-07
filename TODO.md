@@ -32,4 +32,6 @@ benchmark gem5.fast
 
 python: trace-boot, allow taking ALL run options, just set some defaults differently
 
-gem5: expose running the tests: `scons build/ARM/tests/opt/quick/se`, etc. 
+gem5: expose running the tests: `scons build/ARM/tests/opt/quick/se`, etc.
+
+Integrate UML properly in the scripts: https://github.com/cirosantilli/linux-kernel-module-cheat#user-mode-linux
