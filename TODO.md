@@ -6,6 +6,8 @@ minimize getting started, keep only most crucial techniques there, even if it me
 
 Docker or some other setup for the Ubuntu image. https://stackoverflow.com/questions/37906425/booting-gem5-x86-ubuntu-full-system-simulation
 
+finer script argument factoring
+
 Linux `__builtin_expect` make test with gem5 https://stackoverflow.com/questions/7346929/why-do-we-use-builtin-expect-when-a-straightforward-way-is-to-use-if-else/31540623#31540623
 
 `do-release`: get github release upload working through curl API, see code comment.
