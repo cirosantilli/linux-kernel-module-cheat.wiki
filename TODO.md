@@ -1,8 +1,6 @@
-build linux kernel manually, explicit kernel configs. First QEMU copy, then our tweaks. To enable build kernel without buildroot. Also look into kernel modules.
-
-`data/readfile` does not work when running multiple simultaneous gem5 instances. Instead, we should pass the contents of `readfile` as a arguement to `./run`, and put one readfile for each run_dir.
-
 minimize getting started, keep only most crucial techniques there, even if it means duplicating sections with more complete sections outside. Link to those more complete sections. Use `-a x86_64` on first command to emphasize arch.
+
+build linux kernel manually, explicit kernel configs. First QEMU copy, then our tweaks. To enable build kernel without buildroot. Also look into kernel modules.
 
 Docker or some other setup for the Ubuntu image. https://stackoverflow.com/questions/37906425/booting-gem5-x86-ubuntu-full-system-simulation
 
