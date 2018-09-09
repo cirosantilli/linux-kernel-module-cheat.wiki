@@ -29,3 +29,5 @@ gem5: expose running the tests: `scons build/ARM/tests/opt/quick/se`, etc.
 Integrate UML properly in the scripts: https://github.com/cirosantilli/linux-kernel-module-cheat#user-mode-linux
 
 expose gem5 se.py?
+
+--suffix is a build id for buildroot, should also be called a build id...
