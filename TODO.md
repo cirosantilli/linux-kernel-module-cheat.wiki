@@ -31,3 +31,5 @@ Integrate UML properly in the scripts: https://github.com/cirosantilli/linux-ker
 expose gem5 se.py?
 
 --suffix is a build id for buildroot, should also be called a build id...
+
+Review graphics section.
