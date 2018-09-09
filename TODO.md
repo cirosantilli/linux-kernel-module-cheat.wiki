@@ -36,4 +36,4 @@ gem5: expose running the tests: `scons build/ARM/tests/opt/quick/se`, etc.
 
 Integrate UML properly in the scripts: https://github.com/cirosantilli/linux-kernel-module-cheat#user-mode-linux
 
-expose se.py
+expose gem5 se.py?
