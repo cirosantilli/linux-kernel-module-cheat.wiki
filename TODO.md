@@ -33,3 +33,5 @@ expose gem5 se.py?
 --suffix is a build id for buildroot, should also be called a build id...
 
 Review graphics section.
+
+add yocto images as well
