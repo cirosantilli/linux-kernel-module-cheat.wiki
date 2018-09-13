@@ -29,3 +29,5 @@ Integrate UML properly in the scripts: https://github.com/cirosantilli/linux-ker
 expose gem5 se.py?
 
 add yocto images as well
+
+get rid of trace2line.sh.
