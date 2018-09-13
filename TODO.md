@@ -4,11 +4,13 @@ Docker or some other setup for the Ubuntu image. https://stackoverflow.com/quest
 
 finer script argument factoring, e.g. no `--run-id` on `./build-*` ...
 
+move https://github.com/cirosantilli/newlib-examples in here
+
 Linux `__builtin_expect` make test with gem5 https://stackoverflow.com/questions/7346929/why-do-we-use-builtin-expect-when-a-straightforward-way-is-to-use-if-else/31540623#31540623
 
 `do-release`: get github release upload working through curl API, see code comment.
 
-Do a Linux kernel config bisection detailed example with `ktest`, possibly copy setup from: https://github.com/satoru-takeuchi/elkdat
+Do a Linux kernel config bisection detailed example with `ktest`, possibly Tests for --paramcopy setup from: https://github.com/satoru-takeuchi/elkdat
 
 Decouple port selection from directory selection when using -n, use two separate flags. Otherwise, if you run, checkpoint, start another, then you can't restore gem5 (needs new port but old checkpoint dir).
 
