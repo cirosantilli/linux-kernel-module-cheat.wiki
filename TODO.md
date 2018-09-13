@@ -1,14 +1,8 @@
-cleanup the following sections before v2 publish:
-
-- graphics
-
-minimize getting started, keep only most crucial techniques there, even if it means duplicating sections with more complete sections outside. Link to those more complete sections. Use `-a x86_64` on first command to emphasize arch.
-
 build linux kernel manually, explicit kernel configs. First QEMU copy, then our tweaks. To enable build kernel without buildroot. Also look into kernel modules.
 
 Docker or some other setup for the Ubuntu image. https://stackoverflow.com/questions/37906425/booting-gem5-x86-ubuntu-full-system-simulation
 
-finer script argument factoring
+finer script argument factoring, e.g. no `--run-id` on `./build-*` ...
 
 Linux `__builtin_expect` make test with gem5 https://stackoverflow.com/questions/7346929/why-do-we-use-builtin-expect-when-a-straightforward-way-is-to-use-if-else/31540623#31540623
 
@@ -33,9 +27,5 @@ gem5: expose running the tests: `scons build/ARM/tests/opt/quick/se`, etc.
 Integrate UML properly in the scripts: https://github.com/cirosantilli/linux-kernel-module-cheat#user-mode-linux
 
 expose gem5 se.py?
-
---suffix is a build id for buildroot, should also be called a build id...
-
-Review graphics section.
 
 add yocto images as well
