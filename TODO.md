@@ -1,6 +1,5 @@
 cleanup the following sections before v2 publish:
 
-- clean the build
 - graphics
 
 minimize getting started, keep only most crucial techniques there, even if it means duplicating sections with more complete sections outside. Link to those more complete sections. Use `-a x86_64` on first command to emphasize arch.
