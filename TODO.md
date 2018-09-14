@@ -1,3 +1,5 @@
+QEMU deal with qemu-img better. Generate .cow2 on the fly if not there. Add build-buildroot option to force it to happen.
+
 restore the patches/ mechanism in build
 
 make bench-all work
