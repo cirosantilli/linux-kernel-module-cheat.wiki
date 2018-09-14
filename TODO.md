@@ -47,3 +47,5 @@ add yocto images as well
 get rid of trace2line.sh.
 
 serialize multiple commands into sh, so e.g. we can get a script that does all the Linux build steps. also handle newline formatting nicely to group option value pairs e.g. `--key my-value`.
+
+Find Buildroot options with make menuconfig: make awesome with savedefconfig. Maybe explain that on the Linux kernel itself when that is split out of Buildroot.
