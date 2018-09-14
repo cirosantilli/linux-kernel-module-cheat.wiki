@@ -1,3 +1,7 @@
+restore the patches/ mechanism in build
+
+make bench-all work
+
 build linux kernel manually, explicit kernel configs. First QEMU copy, then our tweaks. To enable build kernel without buildroot. Also look into kernel modules.
 
 Docker or some other setup for the Ubuntu image. https://stackoverflow.com/questions/37906425/booting-gem5-x86-ubuntu-full-system-simulation
