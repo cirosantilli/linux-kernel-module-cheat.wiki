@@ -4,6 +4,8 @@ restore the patches/ mechanism in build
 
 make bench-all work
 
+review buildroot section, it's crap
+
 build linux kernel manually, explicit kernel configs. First QEMU copy, then our tweaks. To enable build kernel without buildroot. Also look into kernel modules.
 
 test in docker and prebuilt getting started. Add a tested on marker on the Docker.
