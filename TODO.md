@@ -6,7 +6,7 @@ make bench-all work
 
 review buildroot section, it's crap
 
-build linux kernel manually, explicit kernel configs. First QEMU copy, then our tweaks. To enable build kernel without buildroot. Also look into kernel modules.
+build linux kernel manually, explicit kernel configs. First QEMU copy, then our tweaks. To enable build kernel without buildroot. Also look into kernel modules. Explain how to do: Find Buildroot options with make menuconfig: make awesome with savedefconfig. Maybe explain that on the Linux kernel itself when that is split out of Buildroot.
 
 test in docker and prebuilt getting started. Add a tested on marker on the Docker.
 
@@ -47,5 +47,3 @@ add yocto images as well
 get rid of trace2line.sh.
 
 serialize multiple commands into sh, so e.g. we can get a script that does all the Linux build steps. also handle newline formatting nicely to group option value pairs e.g. `--key my-value`.
-
-Find Buildroot options with make menuconfig: make awesome with savedefconfig. Maybe explain that on the Linux kernel itself when that is split out of Buildroot.
