@@ -1,8 +1,6 @@
-QEMU deal with qemu-img better. Generate .cow2 on the fly if not there. Add build-buildroot option to force it to happen.
+https://stackoverflow.com/questions/24987542/is-there-a-link-to-github-for-downloading-a-file-in-the-latest-release-of-a-repo create a python 3 liner. wget, parse json, wget.
 
 restore the patches/ mechanism in build
-
-make bench-all work
 
 review buildroot section, it's crap
 
