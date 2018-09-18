@@ -49,3 +49,5 @@ get rid of trace2line.sh.
 serialize multiple commands into sh, so e.g. we can get a script that does all the Linux build steps. also handle newline formatting nicely to group option value pairs e.g. `--key my-value`.
 
 prebuilt gem5: reverse qemu-img on the distributed qcow2 :-)
+
+android. yes, my desire to suffer is that great
