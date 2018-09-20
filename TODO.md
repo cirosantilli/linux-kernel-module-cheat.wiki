@@ -70,3 +70,5 @@ BrokenPipeError: [Errno 32] Broken pipe
 add a `--dry-run` option to `run` that prints the command to run, but does not actually run it. Ideally also does not create any directories or files.
 
 make testing more granular, document how to test just qemu or just gem5 kernel boots for example
+
+provide a citation mechanism to gain research fame :-)
