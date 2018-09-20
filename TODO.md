@@ -51,3 +51,5 @@ serialize multiple commands into sh, so e.g. we can get a script that does all t
 prebuilt gem5: reverse qemu-img on the distributed qcow2 :-)
 
 android. yes, my desire to suffer is that great
+
+Ctrl + C not killing bootstrap in `./build-crosstool-ng`, why?
