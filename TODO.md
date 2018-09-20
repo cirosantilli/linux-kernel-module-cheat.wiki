@@ -66,3 +66,5 @@ gives after closing:
 Exception ignored in: <_io.TextIOWrapper name='<stdout>' mode='w' encoding='UTF-8'>
 BrokenPipeError: [Errno 32] Broken pipe
 ```
+
+add a `--dry-run` option to `run` that prints the command to run, but does not actually run it. Ideally also does not create any directories or files.
