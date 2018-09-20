@@ -53,3 +53,16 @@ prebuilt gem5: reverse qemu-img on the distributed qcow2 :-)
 android. yes, my desire to suffer is that great
 
 Ctrl + C not killing bootstrap in `./build-crosstool-ng`, why?
+
+`common.run_cmd` let it pipe properly, e.g.:
+
+```
+./run-toolchain -aA --baremetal all objdump -- -S ./out/baremetal/aarch64/qemu/virt/main.elf | less
+```
+
+gives after closing:
+
+```
+Exception ignored in: <_io.TextIOWrapper name='<stdout>' mode='w' encoding='UTF-8'>
+BrokenPipeError: [Errno 32] Broken pipe
+```
