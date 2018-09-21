@@ -72,3 +72,5 @@ add a `--dry-run` option to `run` that prints the command to run, but does not a
 make testing more granular, document how to test just qemu or just gem5 kernel boots for example
 
 gem5 cannot build while another one is running, because m5term is being executed and we try to overwrite
+
+c++ baremetal
