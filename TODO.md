@@ -76,3 +76,5 @@ gem5 cannot build while another one is running, because m5term is being executed
 baremetal c++
 
 baremetal don't rebuild based on timestamp. Don't feel like adding a Makefile... https://stackoverflow.com/questions/4310607/how-can-i-implement-a-makefile-style-algorithm-in-python
+
+prebuilts for baremetal examples
