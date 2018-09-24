@@ -1,7 +1,5 @@
 gem5 semihosting
 
-aarch64 semihosting exit
-
 restore the patches/ mechanism in build
 
 review buildroot section, it's crap
