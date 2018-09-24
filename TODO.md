@@ -1,5 +1,7 @@
 gem5 semihosting
 
+aarch64 exit semihost connect status from C
+
 restore the patches/ mechanism in build
 
 review buildroot section, it's crap
