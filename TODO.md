@@ -8,7 +8,7 @@ build linux kernel manually, explicit kernel configs. First QEMU copy, then our 
 
 test in docker and prebuilt getting started. Add a tested on marker on the Docker.
 
-Docker or some other setup for the Ubuntu image. https://stackoverflow.com/questions/37906425/booting-gem5-x86-ubuntu-full-system-simulation
+Docker or some other setup for the Ubuntu image https://github.com/cirosantilli/linux-kernel-module-cheat/issues/35
 
 finer script argument factoring, e.g. no `--run-id` on `./build-*` ...
 
