@@ -1,4 +1,4 @@
-aarch64 exit semihost connect status from C
+aarch64 newlib _exit semihost connect status from C
 
 restore the patches/ mechanism in build
 
