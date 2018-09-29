@@ -1,10 +1,14 @@
+build linux kernel manually, explicit kernel configs. First QEMU copy, then our tweaks. To enable build kernel without buildroot. Also look into kernel modules. Explain how to do: Find Buildroot options with make menuconfig: make awesome with savedefconfig. Maybe explain that on the Linux kernel itself when that is split out of Buildroot.
+
+- review prebuilt section. Explain GCC search algorithm.
+- explain on testing part the ./build-all --linux etc.
+- remove references to ./build-buildroot -l from README
+
 aarch64 newlib _exit semihost connect status from C
 
 restore the patches/ mechanism in build
 
 review buildroot section, it's crap
-
-build linux kernel manually, explicit kernel configs. First QEMU copy, then our tweaks. To enable build kernel without buildroot. Also look into kernel modules. Explain how to do: Find Buildroot options with make menuconfig: make awesome with savedefconfig. Maybe explain that on the Linux kernel itself when that is split out of Buildroot.
 
 test in docker and prebuilt getting started. Add a tested on marker on the Docker.
 
@@ -76,3 +80,5 @@ baremetal c++
 baremetal don't rebuild based on timestamp. Don't feel like adding a Makefile... https://stackoverflow.com/questions/4310607/how-can-i-implement-a-makefile-style-algorithm-in-python
 
 prebuilts for baremetal examples
+
+automate gdb testing
