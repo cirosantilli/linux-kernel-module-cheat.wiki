@@ -5,7 +5,7 @@ build linux kernel manually, explicit kernel configs. First QEMU copy, then our 
 - remove references to ./build-buildroot -l from README
 - document 9p mount for kernel modules. Sketch:
 
-
+```
 ==== 9P /mnt/out
 
 In addition to `/mnt/9p`, we also map the guest path:
@@ -23,8 +23,7 @@ This may allow you to test guest software, modify and rebuild on host, and the r
 The only downside with this method currently is that we haven't gotten <<overlayfs>> to work with the root path, so you might need some extra setup.
 
 For example, e.g.: libraries won't be at the correct root path.
-
-
+```
 
 aarch64 newlib _exit semihost connect status from C
 
