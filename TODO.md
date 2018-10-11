@@ -1,5 +1,6 @@
 Explain how to do: Find Buildroot options with make menuconfig: make awesome with savedefconfig. Maybe explain that on the Linux kernel itself when that is split out of Buildroot.
 
+- document buildroot only install modules for modprobe
 - review prebuilt section. Explain GCC search algorithm.
 - explain on testing part the ./build-all --linux etc.
 - remove references to ./build-buildroot -l from README
