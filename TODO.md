@@ -11,8 +11,6 @@ Explain how to do: Find Buildroot options with make menuconfig: make awesome wit
 
 aarch64 newlib _exit semihost connect status from C
 
-restore the patches/ mechanism in build
-
 review buildroot section, it's crap
 
 test in docker and prebuilt getting started. Add a tested on marker on the Docker.
