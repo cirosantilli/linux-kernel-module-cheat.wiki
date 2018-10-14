@@ -1,3 +1,9 @@
+we need ./build-buildroot twice... first for toolchain, second for our non-module stuff like userland.
+
+build m5 from buildroot package, this will solve the both Ubuntu and the current problem
+
+factor ./download-dependencies component selection with ./build
+
 move kernel build config options out of ./build-buildroot. Deprecate buiding the kernel through Buildroot, otherwise we would have to maintain both. Then as a consequence, deprecate building the kernel modules through buildroot. Just to those things with the overlay instead. Then move all modules and userland to toplevel.
 
 kernel module build variants to match multiple linux kernel builds
