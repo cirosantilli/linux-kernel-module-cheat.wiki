@@ -1,30 +1,7 @@
 Explain how to do: Find Buildroot options with make menuconfig: make awesome with savedefconfig. Maybe explain that on the Linux kernel itself when that is split out of Buildroot.
 
-- document buildroot only install modules for modprobe
 - review prebuilt section. Explain GCC search algorithm.
-- explain on testing part the ./build-all --linux etc.
 - remove references to ./build-buildroot -l from README
-- document 9p mount for kernel modules. Sketch:
-
-```
-==== 9P /mnt/out
-
-In addition to `/mnt/9p`, we also map the guest path:
-
-....
-/mnt/out
-....
-
-to the host `out/` directory, which contains all build outputs.
-
-TODO: kernel module example.
-
-This may allow you to test guest software, modify and rebuild on host, and the re-test without rebooting.
-
-The only downside with this method currently is that we haven't gotten <<overlayfs>> to work with the root path, so you might need some extra setup.
-
-For example, e.g.: libraries won't be at the correct root path.
-```
 
 aarch64 newlib _exit semihost connect status from C
 
