@@ -51,8 +51,6 @@ serialize multiple commands into sh, so e.g. we can get a script that does all t
 
 prebuilt gem5: reverse qemu-img on the distributed qcow2 :-)
 
-android. yes, my desire to suffer is that great
-
 Ctrl + C not killing bootstrap in `./build-crosstool-ng`, why?
 
 `common.run_cmd` let it pipe properly, e.g.:
@@ -67,6 +65,8 @@ gives after closing:
 Exception ignored in: <_io.TextIOWrapper name='<stdout>' mode='w' encoding='UTF-8'>
 BrokenPipeError: [Errno 32] Broken pipe
 ```
+
+android. yes, my desire to suffer is that great
 
 add a `--dry-run` option to `run` that prints the command to run, but does not actually run it. Ideally also does not create any directories or files.
 
