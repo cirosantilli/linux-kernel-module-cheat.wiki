@@ -1,7 +1,9 @@
-Explain how to do: Find Buildroot options with make menuconfig: make awesome with savedefconfig. Maybe explain that on the Linux kernel itself when that is split out of Buildroot.
+deal with ./build-buildroot --gem5 inside ./build
 
 - review prebuilt section. Explain GCC search algorithm.
 - remove references to ./build-buildroot -l from README
+
+Explain how to do: Find Buildroot options with make menuconfig: make awesome with savedefconfig. Maybe explain that on the Linux kernel itself when that is split out of Buildroot.
 
 aarch64 newlib _exit semihost connect status from C
 
