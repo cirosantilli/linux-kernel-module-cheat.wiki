@@ -1,3 +1,5 @@
+move kernel build config options out of ./build-buildroot. Deprecate buiding the kernel through Buildroot, otherwise we would have to maintain both. Then as a consequence, deprecate building the kernel modules through buildroot. Just to those things with the overlay instead. Then move all modules and userland to toplevel.
+
 deal with ./build-buildroot --gem5 inside ./build
 
 - review prebuilt section. Explain GCC search algorithm.
