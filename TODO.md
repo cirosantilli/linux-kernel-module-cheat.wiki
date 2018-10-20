@@ -89,3 +89,5 @@ baremetal don't rebuild based on timestamp. Don't feel like adding a Makefile...
 prebuilts for baremetal examples
 
 automate gdb testing
+
+./run -aa -gu --gem5-worktree master does not pass worktree to ./gem5-shell
