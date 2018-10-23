@@ -91,3 +91,6 @@ prebuilts for baremetal examples
 automate gdb testing
 
 ./run -aa -gu --gem5-worktree master does not pass worktree to ./gem5-shell
+
+play around with `HAVE_KERNEL_UNCOMPRESSED` 
+ and see if we can get more visibility: https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f16466af385b985f8d56f3fc50146ab41ec0dd89
