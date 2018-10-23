@@ -49,8 +49,6 @@ gem5: expose running the tests: `scons build/ARM/tests/opt/quick/se`, etc.
 
 Integrate UML properly in the scripts: https://github.com/cirosantilli/linux-kernel-module-cheat#user-mode-linux
 
-expose gem5 se.py?
-
 get rid of trace2line.sh.
 
 serialize multiple commands into sh, so e.g. we can get a script that does all the Linux build steps. also handle newline formatting nicely to group option value pairs e.g. `--key my-value`.
