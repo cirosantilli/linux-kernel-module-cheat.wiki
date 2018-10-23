@@ -1,4 +1,4 @@
-we need ./build-buildroot twice... first for toolchain, second for our non-module stuff like userland.
+test bisect-linux-boot-gem5
 
 build m5 from buildroot package, this will solve the both Ubuntu and the current problem
 
