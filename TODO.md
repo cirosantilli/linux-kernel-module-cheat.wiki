@@ -1,3 +1,5 @@
+`build-buildroot`: review readme for following options: `--kernel-modules`
+
 test bisect-linux-boot-gem5
 
 build m5 from buildroot package, this will solve the both Ubuntu and the current problem
