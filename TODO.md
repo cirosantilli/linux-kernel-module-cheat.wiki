@@ -1,23 +1,18 @@
-`build-buildroot`: review readme for following options: `--kernel-modules`
+`build-buildroot`: review readme for following options: `--kernel-modules`, `kernel_modules-`, `-k`, -K`, `--kernel-config`, `-l`
 
 fix initrd and initramfs after moving out of buildroot for kernel build...
 
 test bisect-linux-boot-gem5
 
-build m5 from buildroot package, this will solve the both Ubuntu and the current problem
-
 factor ./download-dependencies component selection with ./build
 
-move kernel build config options out of ./build-buildroot. Deprecate buiding the kernel through Buildroot, otherwise we would have to maintain both. Then as a consequence, deprecate building the kernel modules through buildroot. Just to those things with the overlay instead. Then move all modules and userland to toplevel.
-
-make it posible to select which toolchain to use or which qemu to use (host vs our own), don't fall back under users back
+make it possible to select which toolchain to use or which qemu to use (host vs our own), don't fall back under users back
 
 kernel module build variants to match multiple linux kernel builds
 
 deal with ./build-buildroot --gem5 inside ./build
 
 - review prebuilt section. Explain GCC search algorithm.
-- remove references to ./build-buildroot -l from README
 
 Explain how to do: Find Buildroot options with make menuconfig: make awesome with savedefconfig. Maybe explain that on the Linux kernel itself when that is split out of Buildroot.
 
