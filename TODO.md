@@ -1,5 +1,9 @@
 `build-buildroot`: review readme for following options: `--kernel-modules`, `kernel_modules-`, `-k`, -K`, `--kernel-config`, `-l`
 
+review GDB userland after moving userland out of buildroot package
+
+userland: document how to build and run on host
+
 qemu-user: expose
 
 fix initrd and initramfs after moving out of buildroot for kernel build...
