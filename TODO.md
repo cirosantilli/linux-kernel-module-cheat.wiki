@@ -1,5 +1,7 @@
 `build-buildroot`: review readme for following options: `--kernel-modules`, `kernel_modules-`, `-k`, -K`, `--kernel-config`, `-l`
 
+qemu-user: expose
+
 fix initrd and initramfs after moving out of buildroot for kernel build...
 
 test bisect-linux-boot-gem5
