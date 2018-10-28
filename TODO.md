@@ -2,6 +2,8 @@
 
 review GDB userland after moving userland out of buildroot package
 
+global option to force rebuild, especially for kernel modules that rely on linux kernel?
+
 userland: document how to build and run on host
 
 qemu-user: expose
