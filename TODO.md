@@ -2,9 +2,9 @@
 
 review GDB userland after moving userland out of buildroot package
 
-global option to force rebuild, especially for kernel modules that rely on linux kernel? currently --clean + build
+global option to force rebuild, especially for kernel modules that rely on linux kernel? currently --clean + buil
 
-userland: document how to build and run on host
+userland: document how to build and run on host. Make CLI options possible. Refactor one missing gem5 usage on readme. 
 
 qemu-user: expose, make single --user-mode interface with QEMU
 
