@@ -6,7 +6,7 @@ global option to force rebuild, especially for kernel modules that rely on linux
 
 userland: document how to build and run on host
 
-qemu-user: expose
+qemu-user: expose, make single --user-mode interface with QEMU
 
 fix initrd and initramfs after moving out of buildroot for kernel build...
 
