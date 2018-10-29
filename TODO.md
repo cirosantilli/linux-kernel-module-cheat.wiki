@@ -1,5 +1,7 @@
 `build-buildroot`: review readme for following options: `kernel_modules-`
 
+gdb userland init seems broken, have a look.
+
 explain where our kernel configs come from
 
 review GDB userland after moving userland out of buildroot package
