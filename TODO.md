@@ -1,4 +1,4 @@
-`build-buildroot`: review readme for following options: `--kernel-modules`, `kernel_modules-`, `-k`, -K`, `--kernel-config`, `-l`
+`build-buildroot`: review readme for following options: `kernel_modules-`
 
 review GDB userland after moving userland out of buildroot package
 
