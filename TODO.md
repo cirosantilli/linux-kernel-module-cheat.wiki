@@ -104,3 +104,5 @@ play around with v4.19 `HAVE_KERNEL_UNCOMPRESSED`
 edit section: 
 
 forward --tmux executable for --baremetal and --user
+
+kernel cli treat as array, allow add and remove default options
