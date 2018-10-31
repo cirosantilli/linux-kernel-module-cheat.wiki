@@ -2,6 +2,8 @@
 
 gdb userland init seems broken, have a look. review GDB userland after moving userland out of buildroot package
 
+make serial and kgdb selection perfect on ./run
+
 explain where our kernel configs come from
 
 global option to force rebuild, especially for kernel modules that rely on linux kernel? currently --clean + build
@@ -18,7 +20,7 @@ factor ./download-dependencies component selection with ./build
 
 make it possible to select which toolchain to use or which qemu to use (host vs our own), don't fall back under users back
 
-kernel module build variants to match multiple linux kernel builds
+kernel module build variants to match multiple linux kernel builds, and for host
 
 deal with ./build-buildroot --gem5 inside ./build
 
