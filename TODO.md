@@ -1,10 +1,6 @@
 `build-buildroot`: review readme for following options: `kernel_modules-`
 
-gdb userland init seems broken, have a look. review GDB userland after moving userland out of buildroot package
-
-make serial and kgdb selection perfect on ./run
-
-explain where our kernel configs come from
+gdb userland init seems broken, have a look.
 
 global option to force rebuild, especially for kernel modules that rely on linux kernel? currently --clean + build
 
