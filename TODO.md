@@ -106,3 +106,5 @@ edit section:
 forward --tmux executable for --baremetal and --user
 
 kernel cli treat as array, allow add and remove default options
+
+docker build: provide sample host one CLI that just works, with the build commands.
