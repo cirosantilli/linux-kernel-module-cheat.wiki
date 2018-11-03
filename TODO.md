@@ -98,3 +98,5 @@ kernel cli treat as array, allow add and remove default options
 docker build: provide sample host one CLI that just works, with the build commands.
 
 bench-boot: run in parallel... likely convert to python first.
+
+benchmark: add dhrystone on full system and userland
