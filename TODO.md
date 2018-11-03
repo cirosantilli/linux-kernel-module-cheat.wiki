@@ -1,12 +1,8 @@
 lkmc: clarify that modprobe won't work. Maybe bring a minimal buildroot kernel module to life just for the sake of example.
 
-gdb userland init seems broken, have a look.
-
 global option to force rebuild, especially for kernel modules that rely on linux kernel? currently --clean + build
 
-userland: document how to build and run on host. Make CLI options possible. Refactor one missing gem5 usage on readme.
-
-qemu-user: expose, make single --user-mode interface with QEMU
+prebuilts for baremetal examples
 
 fix initrd and initramfs after moving out of buildroot for kernel build...
 
@@ -37,8 +33,6 @@ finer script argument factoring, e.g. no `--run-id` on `./build-*` ...
 bisect-linux-boot-gem5 fix after v2
 
 Linux `__builtin_expect` make test with gem5 https://stackoverflow.com/questions/7346929/why-do-we-use-builtin-expect-when-a-straightforward-way-is-to-use-if-else/31540623#31540623
-
-`do-release`: get github release upload working through curl API, see code comment.
 
 Do a Linux kernel config bisection detailed example with `ktest`, possibly Tests for --paramcopy setup from: https://github.com/satoru-takeuchi/elkdat
 
@@ -88,8 +82,6 @@ gem5 cannot build while another one is running, because m5term is being executed
 baremetal c++
 
 baremetal don't rebuild based on timestamp. Don't feel like adding a Makefile... https://stackoverflow.com/questions/4310607/how-can-i-implement-a-makefile-style-algorithm-in-python
-
-prebuilts for baremetal examples
 
 automate gdb testing
 
