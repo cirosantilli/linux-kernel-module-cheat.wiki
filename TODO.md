@@ -2,6 +2,8 @@ lkmc: clarify that modprobe won't work. Maybe bring a minimal buildroot kernel m
 
 global option to force rebuild, especially for kernel modules that rely on linux kernel? currently --clean + build
 
+review prebuilt section. Explain GCC search algorithm.
+
 prebuilts for baremetal examples
 
 fix initrd and initramfs after moving out of buildroot for kernel build...
@@ -15,8 +17,6 @@ make it possible to select which toolchain to use or which qemu to use (host vs 
 kernel module build variants to match multiple linux kernel builds, and for host
 
 deal with ./build-buildroot --gem5 inside ./build
-
-- review prebuilt section. Explain GCC search algorithm.
 
 Explain how to do: Find Buildroot options with make menuconfig: make awesome with savedefconfig. Maybe explain that on the Linux kernel itself when that is split out of Buildroot.
 
