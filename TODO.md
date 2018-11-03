@@ -1,5 +1,3 @@
-`build-buildroot`: review readme for following options: `kernel_modules-`
-
 lkmc: clarify that modprobe won't work. Maybe bring a minimal buildroot kernel module to life just for the sake of example.
 
 gdb userland init seems broken, have a look.
