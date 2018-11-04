@@ -99,6 +99,10 @@ docker build: provide sample host one CLI that just works, with the build comman
 
 bench-boot: run in parallel... likely convert to python first.
 
+## Kernel modules
+
+build-modules: install to make available to modprobe
+
 ## Benchmark
 
 benchmark gem5 single file rebuild (link time)
