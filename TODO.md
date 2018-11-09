@@ -1,4 +1,6 @@
-lkmc: clarify that modprobe won't work. Maybe bring a minimal buildroot kernel module to life just for the sake of example.
+test baremetal and userland automatically. Already outputting lkmc_test_fail to terminal, now must check for that.
+
+select config file from cli
 
 global option to force rebuild, especially for kernel modules that rely on linux kernel? currently --clean + build
 
@@ -16,8 +18,6 @@ make it possible to select which toolchain to use or which qemu to use (host vs 
 
 kernel module build variants to match multiple linux kernel builds, and for host
 
-deal with ./build-buildroot --gem5 inside ./build
-
 Explain how to do: Find Buildroot options with make menuconfig: make awesome with savedefconfig. Maybe explain that on the Linux kernel itself when that is split out of Buildroot.
 
 aarch64 newlib _exit semihost connect status from C
@@ -26,11 +26,7 @@ review buildroot section, it's crap
 
 test in docker and prebuilt getting started. Add a tested on marker on the Docker.
 
-Docker or some other setup for the Ubuntu image https://github.com/cirosantilli/linux-kernel-module-cheat/issues/35
-
 finer script argument factoring, e.g. no `--run-id` on `./build-*` ...
-
-bisect-linux-boot-gem5 fix after v2
 
 Linux `__builtin_expect` make test with gem5 https://stackoverflow.com/questions/7346929/why-do-we-use-builtin-expect-when-a-straightforward-way-is-to-use-if-else/31540623#31540623
 
@@ -97,7 +93,13 @@ kernel cli treat as array, allow add and remove default options
 
 docker build: provide sample host one CLI that just works, with the build commands.
 
+## Test
+
 bench-boot: run in parallel... likely convert to python first.
+
+## Images
+
+Docker or some other setup for the Ubuntu image https://github.com/cirosantilli/linux-kernel-module-cheat/issues/35
 
 ## Kernel modules
 
