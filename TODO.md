@@ -114,3 +114,7 @@ build-modules: install to make available to modprobe
 benchmark gem5 single file rebuild (link time)
 
 add dhrystone on full system and userland
+
+## HW architecture
+
+https://github.com/Kobzol/hardware-effects observe all on gem5 bare metal
