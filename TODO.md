@@ -6,8 +6,6 @@ global option to force rebuild, especially for kernel modules that rely on linux
 
 review prebuilt section. Explain GCC search algorithm.
 
-prebuilts for baremetal examples
-
 fix initrd and initramfs after moving out of buildroot for kernel build...
 
 test bisect-linux-boot-gem5
@@ -75,10 +73,6 @@ make testing more granular, document how to test just qemu or just gem5 kernel b
 
 gem5 cannot build while another one is running, because m5term is being executed and we try to overwrite
 
-baremetal c++
-
-baremetal don't rebuild based on timestamp. Don't feel like adding a Makefile... https://stackoverflow.com/questions/4310607/how-can-i-implement-a-makefile-style-algorithm-in-python
-
 automate gdb testing
 
 ./run -aa -gu --gem5-worktree master does not pass worktree to ./gem5-shell
@@ -116,6 +110,10 @@ benchmark gem5 single file rebuild (link time)
 add dhrystone on full system and userland
 
 ## baremetal
+
+baremetal c++
+
+prebuilts for baremetal examples
 
 no_bootloader: don't link to lib C files to make it more minimal, in particular starts at exact address, and disassembly is cleaner
 
