@@ -115,6 +115,12 @@ benchmark gem5 single file rebuild (link time)
 
 add dhrystone on full system and userland
 
+## baremetal
+
+no_bootloader: don't link to lib C files to make it more minimal, in particular starts at exact address, and disassembly is cleaner
+
+build only given targets
+
 ## HW architecture
 
 https://github.com/Kobzol/hardware-effects observe all on gem5 bare metal
