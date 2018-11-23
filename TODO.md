@@ -2,6 +2,8 @@ test baremetal and userland automatically. Already outputting lkmc_test_fail to 
 
 select config file from cli
 
+break up --prebuilt into --qemu-source (host|lkmc) and --toolchain-source (host|bruildroot|crosstool-ng)
+
 global option to force rebuild, especially for kernel modules that rely on linux kernel? currently --clean + build
 
 review prebuilt section. Explain GCC search algorithm.
