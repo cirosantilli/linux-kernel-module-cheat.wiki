@@ -83,8 +83,6 @@ play around with v4.19 `HAVE_KERNEL_UNCOMPRESSED`
  and see if we can get more visibility: https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f16466af385b985f8d56f3fc50146ab41ec0dd89
 edit section: 
 
-forward --tmux executable for --baremetal and --user
-
 kernel cli treat as array, allow add and remove default options
 
 docker build: provide sample host one CLI that just works, with the build commands.
