@@ -1,5 +1,6 @@
 Backlinks:
 
+- 20018-11-28: https://web.archive.org/web/20181126123625/https://news.ycombinator.com peak of 250 unique visitors
 - 2018-10-19: https://rayanfam.com/topics/start-linux-kernel-module-development/ | https://web.archive.org/web/20181102084027/https://rayanfam.com/topics/start-linux-kernel-module-development/
 - 2018-08-14: https://lkml.org/lkml/2018/8/14/774 | https://web.archive.org/web/20180815080500/https://lkml.org/lkml/2018/8/14/774 Upstreaming module init examples to TODO Linux kernel itself? I'm confused, no such evmtests folder in kernel.
 - 2018-06-01: https://blog.rpis.ec/2018/08/realworld-quals-2018-scsi.html | http://web.archive.org/web/20180806082051/https://blog.rpis.ec/2018/08/realworld-quals-2018-scsi.html links to our QEMU EDU driver.
