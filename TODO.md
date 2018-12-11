@@ -93,6 +93,8 @@ docker build: provide sample host one CLI that just works, with the build comman
 
 Assembly examples. Replicate baremetal tree/
 
+Add --static flag.
+
 ## Test
 
 bench-boot: run in parallel... likely convert to python first.
