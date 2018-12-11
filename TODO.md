@@ -1,5 +1,7 @@
 test baremetal and userland automatically. Already outputting lkmc_test_fail to terminal, now must check for that.
 
+test-gdb: move to python
+
 select config file from cli
 
 kvm on raspberry pi
