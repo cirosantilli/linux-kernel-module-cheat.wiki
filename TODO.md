@@ -1,3 +1,5 @@
+destroy ./build, properly track and resolve dependencies, use `./lkmc run emulator=qemu dependencies=1` as interface.
+
 test baremetal and userland automatically. Already outputting lkmc_test_fail to terminal, now must check for that.
 
 test-gdb: move to python
