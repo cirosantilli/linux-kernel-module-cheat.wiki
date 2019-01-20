@@ -1,6 +1,8 @@
-destroy ./build, properly track and resolve dependencies, use `./lkmc run emulator=qemu dependencies=1` as interface.
+fix initrd  after moving out of buildroot for kernel build...
 
-test baremetal and userland automatically. Already outputting lkmc_test_fail to terminal, now must check for that.
+use relative paths as much as possible, especially to produce nicer commands when reporting upstream bugs
+
+destroy ./build, properly track and resolve dependencies, use `./lkmc run emulator=qemu dependencies=1` as interface.
 
 kvm on raspberry pi
 
@@ -10,7 +12,7 @@ global option to force rebuild, especially for kernel modules that rely on linux
 
 review prebuilt section. Explain GCC search algorithm.
 
-fix initrd and initramfs after moving out of buildroot for kernel build...
+fix initramfs after moving out of buildroot for kernel build...
 
 test bisect-linux-boot-gem5
 
