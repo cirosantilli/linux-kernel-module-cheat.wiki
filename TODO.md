@@ -1,6 +1,6 @@
 fix initrd  after moving out of buildroot for kernel build...
 
-use relative paths as much as possible, especially to produce nicer commands when reporting upstream bugs
+use relative paths as much as possible, especially to produce nicer commands when reporting upstream bugs. `consts['root_dir'] = '.'` worked for run, just need to `git grep chdir`, fix them, and then do some more extensive testing on builds.
 
 destroy ./build, properly track and resolve dependencies, use `./lkmc run emulator=qemu dependencies=1` as interface.
 
