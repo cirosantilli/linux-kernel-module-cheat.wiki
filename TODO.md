@@ -46,6 +46,8 @@ Imagemagick dependency for test-gem5-graphics.
 
 Add `--terminal` to ./build-buildroot --terminal -- menuconfig and linux. Explain how to do: Find Buildroot options with make menuconfig: make awesome with savedefconfig. Maybe explain that on the Linux kernel itself when that is split out of Buildroot.
 
+network test: automate by downloading a known github raw page that we create. #test-the-internet
+
 ## gem5
 
 expose running the tests: `scons build/ARM/tests/opt/quick/se`, etc.
