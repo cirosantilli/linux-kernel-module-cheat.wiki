@@ -61,6 +61,10 @@ make testing more granular, document how to test just qemu or just gem5 kernel b
 
 kernel cli treat as array, allow add and remove default options
 
+Imagemagick dependency for test-gem5-graphics.
+
+Add `--terminal` to ./build-buildroot --terminal -- menuconfig and linux.
+
 ## gem5
 
 expose running the tests: `scons build/ARM/tests/opt/quick/se`, etc.
@@ -74,6 +78,8 @@ Linux `__builtin_expect` make test with gem5 https://stackoverflow.com/questions
 Assembly examples. Replicate baremetal tree/
 
 Add --static flag.
+
+./test-gdb: make work for x86-64 userland
 
 ## Test
 
