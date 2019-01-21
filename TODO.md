@@ -1,7 +1,5 @@
 prebuilts for baremetal examples
 
-fix initrd  after moving out of buildroot for kernel build...
-
 use relative paths as much as possible, especially to produce nicer commands when reporting upstream bugs. `consts['root_dir'] = '.'` worked for run, just need to `git grep chdir`, fix them, and then do some more extensive testing on builds.
 
 break up --prebuilt into --qemu-source (host|lkmc) and --toolchain-source (host|bruildroot|crosstool-ng). make it possible to select which toolchain to use or which qemu to use (host vs our own), don't fall back under users back
