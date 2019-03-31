@@ -58,7 +58,11 @@ Linux `__builtin_expect` make test with gem5 https://stackoverflow.com/questions
 
 prefix all headers and their definitions with lkmc
 
+bst-vs-heap: finish migration. Achieve, beauty.
+
 run and gdb: make work for x86-64 userland native
+
+gdb: break at main by default...
 
 ## Test
 
