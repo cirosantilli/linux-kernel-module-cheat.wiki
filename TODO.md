@@ -44,7 +44,11 @@ Add `--terminal` to ./build-buildroot --terminal -- menuconfig and linux. Explai
 
 network test: automate by downloading a known github raw page that we create. #test-the-internet
 
+## gdb
+
 automate gdb linux kernel boot testing: #test-gdb-linux-kernel
+
+automate test-gdb for userland https://github.com/cirosantilli/linux-kernel-module-cheat#test-gdb
 
 ## gem5
 
