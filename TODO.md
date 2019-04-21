@@ -1,4 +1,4 @@
-use relative paths as much as possible, especially to produce nicer commands when reporting upstream bugs. `consts['root_dir'] = '.'` worked for run, but other scripts have some crappy things like `./run-gdb` that require changing directory, currently encapsulated by `sh.run(cwd=`, so each command can have a different relative path requried. One solution would be to create a CliPath abstraction that resolves the absolute directory to relative...
+use relative paths as much as possible, especially to produce nicer commands when reporting upstream bugs. `consts['root_dir'] = '.'` worked for run, but other scripts have some crappy things like `./run-gdb` that require changing directory, currently encapsulated by `sh.run(cwd=`, so each command can have a different relative path requried. Likely the best way to go is to convert everything to pathlib.
 
 break up --prebuilt into --qemu-source (host|lkmc) and --toolchain-source (host|bruildroot|crosstool-ng). make it possible to select which toolchain to use or which qemu to use (host vs our own), don't fall back under users back
 
