@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2019-04: https://rocketchat.nalys.tk presumably a deployment of https://rocket.chat/ by https://www.nalys-group.com/en/home who does embedded
 - 2019-03: https://hackmd.io/s/BkhVVlHu4 http://archive.is/uSxf6
 - 2019-03-22: https://twitter.com/binitamshah/status/1108674416769187840 60k followers https://t.co/nBUWwtznkb Side effect of https://news.ycombinator.com/item?id=19428700
 - 2019-01-22: https://hackmd.io/QHZIeYFRSvSegWbiwQYL6Q but link removed 2019-01-29.
