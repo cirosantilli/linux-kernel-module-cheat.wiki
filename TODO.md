@@ -94,6 +94,8 @@ add dhrystone on full system and userland
 
 ## baremetal
 
+convert lkmc_test_fail to lkmc_exit_status. This would unify userland and baremetal further, giving both the concept of exit status, which can be asserted on path_properties.
+
 baremetal c++
 
 aarch64 newlib _exit semihost connect status from C
