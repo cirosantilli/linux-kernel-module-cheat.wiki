@@ -94,6 +94,8 @@ add dhrystone on full system and userland
 
 ## baremetal
 
+baremetal asserts: factor out with userland assembly. In particular, print line, add an eq that prints values.
+
 arch/arm move to syntax unified. Does not seem possible from CLI... so need an include? `-masm-syntax-unified` is GCC only. `glsf|g '\.S$' |mrr '#(\d)/\1/g' D`
 
 baremetal c++
