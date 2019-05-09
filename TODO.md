@@ -64,7 +64,7 @@ bst-vs-heap: finish migration. Achieve, beauty.
 
 move asm_main return to int
 
-### #x86_64
+### x86_64
 
 Migrate stuff that I use a lot:
 
