@@ -97,7 +97,7 @@ add dhrystone on full system and userland
 
 ## baremetal
 
-baremetal asserts: factor out with userland assembly.
+baremetal asserts: factor out with userland assembly. At same time, make userland assembly use abort instead of current weird return mechanism.
 
 arch/arm move to syntax unified. Does not seem possible from CLI... so need an include? `-masm-syntax-unified` is GCC only. `glsf|g '\.S$' |mrr '#(\d)/\1/g' D`
 
