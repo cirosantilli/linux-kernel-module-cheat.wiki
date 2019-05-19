@@ -73,7 +73,7 @@ Migrate stuff that I use a lot:
 
 ## Test
 
-bench-boot: run in parallel... likely convert to python first.
+test-boot: preserve all logs. Currently overwrite if another thread with same ID comes along. We should just keep incrementing the --run-id all the time? Maybe this will lead QEMU to blow up due to port issues. Again this leads me to want to separate ports... 139c344c7900beea104c05ab891f6f32520d8bc2
 
 ## Images
 
