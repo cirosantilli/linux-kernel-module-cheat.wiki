@@ -48,8 +48,6 @@ network test: automate by downloading a known github raw page that we create. #t
 
 automate gdb linux kernel boot testing: #test-gdb-linux-kernel
 
-automate test-gdb for userland https://github.com/cirosantilli/linux-kernel-module-cheat#test-gdb
-
 ## gem5
 
 expose running the tests: `scons build/ARM/tests/opt/quick/se`, etc.
