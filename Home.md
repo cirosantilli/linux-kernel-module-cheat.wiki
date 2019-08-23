@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2019-08: http://wiki.sinku.me/books/android-root/page/linux-kernel-exploitation cannot connect or find out what it is
 - 2019-05: http://mantech.jira.com/browse/FSR-136 | http://mantech.jira.com/projects/FSR/issues/FSR-136 OMG that Jira cloud thing exposes URLs backlinks, it's insane. Presumably: https://en.wikipedia.org/wiki/ManTech_International | https://www.mantech.com/ FSR presumably Field Service Representative, AKA the people who go on the battlefield to ensure that the defense systems are working. Here is a job description based on Baghdad http://web.archive.org/web/20190512095854/https://www.linkedin.com/jobs/view/aerostat-fsr-at-mantech-1074694731/ 
 - 2019-04: https://rocketchat.nalys.tk presumably a deployment of https://rocket.chat/ by https://www.nalys-group.com/en/home who does embedded
 - 2019-03: https://hackmd.io/s/BkhVVlHu4 http://archive.is/uSxf6
