@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2019-12: https://wiki.mediatek.inc/display/CPT1DE2/Debugging+Simulated+Linux+Kernel
 - 2019-12 http://wiki.tum.de/display/lis/MA+Sebastian+Nagel
 - 2019-09-26: http://classroom.google.com/c/NDEyMjExODM3NTNa TODO identify
 - 2019-08: http://wiki.sinku.me/books/android-root/page/linux-kernel-exploitation cannot connect or find out what it is
