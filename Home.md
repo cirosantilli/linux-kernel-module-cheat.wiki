@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2020-04: http://cyber-place.ru/showthread.php Some Russian forum, can't find exact thread easily. Shady Russians continue.
 - 2020-04-09 https://forum.pine64.org/showthread.php?tid=9588&pid=63807#pid63807
 - 2020-04-11: http://prj.cnpo.ru/issues/37080 private Redmine issue tracker for this Russian security researcher company: https://npo-echelon.ru/en/ Shady stuff.
 - 2020-03-15: https://devarea.com/linux-kernel-development-and-writing-a-simple-kernel-module featured on Hacker News https://news.ycombinator.com/item?id=22579640 and several people saw my comment there made 2 years ago and came over, funny
