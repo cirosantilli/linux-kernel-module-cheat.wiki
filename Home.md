@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2020-05-05 (to GH pages): http://nsg-wiki.intel.com/display/FW/gem5+Documentation Intel's last commit to gem5 was in 2014 by Michael Adler. But they did have a few messages from Lin, Yen Fu and Jake Vidal https://www.linkedin.com/in/jake-vidal/ (SSD) and Prasen Chakraborty on the mailing list in the last few months, but focusing on ARM interestingly. So Intel SSDs are likely using ARM.
 - 2020-04: http://cyber-place.ru/showthread.php Some Russian forum, can't find exact thread easily. Shady Russians continue.
 - 2020-04-09 https://forum.pine64.org/showthread.php?tid=9588&pid=63807#pid63807
 - 2020-04-11: http://prj.cnpo.ru/issues/37080 private Redmine issue tracker for this Russian security researcher company: https://npo-echelon.ru/en/ Shady stuff.
