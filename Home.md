@@ -7,7 +7,7 @@ Backlinks:
 - 2020-04-09 https://forum.pine64.org/showthread.php?tid=9588&pid=63807#pid63807
 - 2020-04-11: http://prj.cnpo.ru/issues/37080 private Redmine issue tracker for this Russian security researcher company: https://npo-echelon.ru/en/ Shady stuff.
 - 2020-03-15: https://devarea.com/linux-kernel-development-and-writing-a-simple-kernel-module featured on Hacker News https://news.ycombinator.com/item?id=22579640 and several people saw my comment there made 2 years ago and came over, funny
-- 2020-01: http://nsg-wiki.intel.com/pages/viewpage.action NGS likely stands for the "Next Generation & Standards" group mentioned at: https://www.linkedin.com/jobs/view/5g-and-beyond-cellular-standards-architect-at-intel-corporation-1448120087/ whose job title reads "5G and Beyond Cellular Standards Architect"
+- 2020-01: http://nsg-wiki.intel.com/pages/viewpage.action NGS likely stands for the "Next Generation & Standards" group mentioned at: https://www.linkedin.com/jobs/view/5g-and-beyond-cellular-standards-architect-at-intel-corporation-1448120087/ whose job title reads "5G and Beyond Cellular Standards Architect". Also hit as: http://nsg-wiki.intel.com/display/FW/03.+gem5+Documentation later on.
 - 2019-12: https://wiki.mediatek.inc/display/CPT1DE2/Debugging+Simulated+Linux+Kernel
 - 2019-12 http://wiki.tum.de/display/lis/MA+Sebastian+Nagel
 - 2019-09-26: http://classroom.google.com/c/NDEyMjExODM3NTNa TODO identify
