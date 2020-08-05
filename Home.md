@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2020-08-05 https://github.imec.be https://en.wikipedia.org/wiki/IMEC
 - 2020-06-20 http://confluence.tttech.com/display/MOTIONWISE/9-2083+PCIe+Communication+-+1.+muser_virtio_net Embedded consultants from Germany/Austria. Motionwise is some self-driving safety product: https://www.tttech-auto.com/products/automated-driving/motionwise/ Muser might be this KVM thing: https://kvmforum2019.sched.com/event/TmvV/muser-mediated-user-space-device-thanos-makatos-swapnil-ingle-nutanix
 - 2020-05-31 http://wiki.muc.ccc.de/asm:20:workshops:shitty_rootkit "Rob" from the Chaos Computer Club Munich (muCCC) recommended LKMC as the setup for an exploit tutorial which was part of their Active symposium Munich event: http://wiki.muc.ccc.de/asm:20:start
 - 2020-05-05 (to GH pages): http://nsg-wiki.intel.com/display/FW/gem5+Documentation Intel's last commit to gem5 was in 2014 by Michael Adler. But they did have a few messages from Lin, Yen Fu and Jake Vidal https://www.linkedin.com/in/jake-vidal/ (SSD) and Prasen Chakraborty on the mailing list in the last few months, but focusing on ARM interestingly. So Intel SSDs are likely using ARM.
