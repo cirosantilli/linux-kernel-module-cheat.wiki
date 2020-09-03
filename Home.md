@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2020-09-03 http://wiki.mediatek.inc/display/CAI2CSA/Debugging+Simulated+Linux+Kernel
 - 2020-08-28 https://web.archive.org/web/20200828181420/https://github.com/trending/python
 - 2020-08-05 https://github.imec.be https://en.wikipedia.org/wiki/IMEC
 - 2020-06-20 http://confluence.tttech.com/display/MOTIONWISE/9-2083+PCIe+Communication+-+1.+muser_virtio_net Embedded consultants from Germany/Austria. Motionwise is some self-driving safety product: https://www.tttech-auto.com/products/automated-driving/motionwise/ Muser might be this KVM thing: https://kvmforum2019.sched.com/event/TmvV/muser-mediated-user-space-device-thanos-makatos-swapnil-ingle-nutanix
