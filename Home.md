@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2020-09-09 https://github.com/Nitesh8998/Useful-Academic-Links#kernel-dev-and-device-drivers
 - 2020-09-03 http://wiki.mediatek.inc/display/CAI2CSA/Debugging+Simulated+Linux+Kernel
 - 2020-08-28 https://web.archive.org/web/20200828181420/https://github.com/trending/python
 - 2020-08-05 https://github.imec.be https://en.wikipedia.org/wiki/IMEC
