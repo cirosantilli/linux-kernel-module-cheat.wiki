@@ -1,6 +1,6 @@
 Backlinks:
 
-- 2020-11 https://pwn.college/modules/kernel "A much more feature-rich kernel dev and pwn environment." as opposed to theirs: https://github.com/pwncollege/pwnkernel which does a direct static busybox build with host toolchain.
+- 2020-11 https://pwn.college/modules/kernel "A much more feature-rich kernel dev and pwn environment." as opposed to theirs: https://github.com/pwncollege/pwnkernel which does a direct static busybox build with host toolchain statically linked in.
 - 2020-09-17 http://www.voidcn.com/article/p-pvuroikn-buq.html Scraper translator of: https://stackoverflow.com/questions/28315265/how-to-add-a-new-device-in-qemu-source-code
 - 2020-09-09 https://github.com/Nitesh8998/Useful-Academic-Links#kernel-dev-and-device-drivers
 - 2020-09-03 http://wiki.mediatek.inc/display/CAI2CSA/Debugging+Simulated+Linux+Kernel
