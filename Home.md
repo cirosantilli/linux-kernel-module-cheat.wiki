@@ -1,6 +1,6 @@
 Backlinks:
 
-- 2021-01-01 https://twitter.com/dakami/status/1344853681749934080 Dan Kaminsky 90k followers https://t.co/jTz5pY5scE
+- 2021-01-01 https://twitter.com/dakami/status/1344853681749934080 Dan Kaminsky 90k followers https://t.co/jTz5pY5scE https://en.wikipedia.org/wiki/Dan_Kaminsky security person
 - 2020-12-29 https://lists.cs.princeton.edu/mailman a few hits, most MLs are private though. Could possibly be: https://lists.cs.princeton.edu/pipermail/parsec-users/2018-March/001711.html who knows.
 - 2020-12-19 https://twitter.com/B3nac/status/1341070373367017473 5k follower Android security person
 - 2020-11 https://pwn.college/modules/kernel "A much more feature-rich kernel dev and pwn environment." as opposed to theirs: https://github.com/pwncollege/pwnkernel which does a direct static busybox build with host toolchain statically linked in.
