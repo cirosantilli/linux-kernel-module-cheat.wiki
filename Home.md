@@ -35,6 +35,7 @@ Backlinks:
 - 2018-06-01: https://blog.rpis.ec/2018/08/realworld-quals-2018-scsi.html | http://web.archive.org/web/20180806082051/https://blog.rpis.ec/2018/08/realworld-quals-2018-scsi.html links to our QEMU EDU driver.
 - 2018-07-06: http://labsyouth.cybozu.com/o/ag.cgi | https://en.wikipedia.org/wiki/Cybozu | Some young person recruitment thing? https://translate.google.com/translate?sl=auto&tl=en&js=y&prev=_t&hl=en&ie=UTF-8&u=http%3A%2F%2Flabs.cybozu.co.jp%2Fyouth%2Frequirements.html&edit-text=
 - 2018-03-03: http://www.importnew.com/28210.html
+- 2018-02-23 https://developer.aliyun.com/article/616542?spm=a2c6h.14164896.0.0.700540a1VH0IKW 从java9共享内存加载modules说起 (how to load shared modules from Java 9 shared memory) pointing to: https://github.com/cirosantilli/linux-kernel-module-cheat/blob/master/kernel_module/user/common.h?spm=a2c6h.12873639.0.0.960d496doGC7ZH&file=common.h
 - 2017-11-12: https://twitter.com/matteyeux/status/929733006172086273 2K followers at time
 - 2017-11: http://hackcave.ryver.com/index.html Private chat of http://www.hackcave.net/ ? 
 - 2017-08: https://gxnotes.com/article/168479.html
