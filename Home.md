@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2021-04-03 https://twitter.com/cirosantilli/status/1379000106670772229 Andrei Warkentin, VMware employee focused on ARM
 - 2021-04-01 https://github.com/revng/pagebuster used this repo as reference setup. Security people.
 - 2021-02-07 https://xakep.ru/2021/02/05/htb-ropetwo-rop/ kernel exploit reproduction on VM, uses VirtualBox but recomments this for QEMU
 - 2021-01-14 https://stackoverflow.com/questions/65710947/qemu-pci-device-fires-forever "QEMU PCI Device fires forever"
