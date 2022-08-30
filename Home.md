@@ -1,6 +1,5 @@
 Backlinks:
 
-- 2022-08 from inside.imgtech.com to https://cirosantilli.com/linux-kernel-module-cheat
 - 2022-05 https://jira.fkie.fraunhofer.de to https://cirosantilli.com/linux-kernel-module-cheat/fatal-kernel-too-old-failure-in-userland-simulation.html Fraunhofer-Institut für Kommunikation, Informationsverarbeitung und Ergonomie.
 - 2021-12 https://rpis.ec security people
 - 2021-09 https://inside.imgtec.org Welcome to the team, now Chinese owned Imagination Technologies: https://en.wikipedia.org/wiki/Imagination_Technologies
