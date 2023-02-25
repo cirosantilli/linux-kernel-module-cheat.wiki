@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2023-02 code.sec.samsung.net another big name to the list!
 - 2022-12 https://c.yadro.com A Russian cloud services company: https://yadro.com/en Thatś how it goes with open source, you end up helping dictatorships as well as democracies. Though is Russia, tech people tend to be against their government still.
 - 2022-05 https://jira.fkie.fraunhofer.de to https://cirosantilli.com/linux-kernel-module-cheat/fatal-kernel-too-old-failure-in-userland-simulation.html Fraunhofer-Institut für Kommunikation, Informationsverarbeitung und Ergonomie.
 - 2021-12 https://rpis.ec security people
