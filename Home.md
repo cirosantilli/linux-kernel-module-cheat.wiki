@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2023-05: https://collab.lge.com and http://hyunwkim-systemd-gdb.vbee.lge.com/ lge.com redirects to lg.com, korean electronics maker: collab.lge.com It is unclear what any of the subdomains might host.
 - 2023-03 https://clcxm.atlassian.net to https://cirosantilli.com/linux-kernel-module-cheat/manipulate-pci-registers-directly.html Atlassian Cloud instance of... TODO!
 - 2023-02 https://code.sec.samsung.net another big name to the list!
 - 2022-12 https://c.yadro.com A Russian cloud services company: https://yadro.com/en Thatś how it goes with open source, you end up helping dictatorships as well as democracies. Though is Russia, tech people tend to be against their government still.
