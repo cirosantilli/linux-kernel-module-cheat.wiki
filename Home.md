@@ -1,5 +1,8 @@
 Backlinks:
 
+- 2023-06 https://github.com/SeanPesce/SELinux-Kernel-Module-Bypass
+- 2023-06 https://seanpesce.blogspot.com/2023/05/bypassing-selinux-with-initmodule.html
+- 2023-05 https://nerdocs.atlassian.net Closed project management of the Northeastern University Electric racing team: https://electricracing.northeastern.edu/
 - 2023-05: https://collab.lge.com and http://hyunwkim-systemd-gdb.vbee.lge.com/ lge.com redirects to lg.com, korean electronics maker: collab.lge.com It is unclear what any of the subdomains might host.
 - 2023-03 https://clcxm.atlassian.net to https://cirosantilli.com/linux-kernel-module-cheat/manipulate-pci-registers-directly.html Atlassian Cloud instance of... TODO!
 - 2023-02 https://code.sec.samsung.net another big name to the list!
