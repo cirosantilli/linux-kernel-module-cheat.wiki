@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2023-08 gov.teams.microsoft.us to https://cirosantilli.com/linux-kernel-module-cheat/gdb-step-debug-userland-processes
 - 2023-06 https://github.com/SeanPesce/SELinux-Kernel-Module-Bypass
 - 2023-06 https://seanpesce.blogspot.com/2023/05/bypassing-selinux-with-initmodule.html
 - 2023-05 https://nerdocs.atlassian.net Closed project management of the Northeastern University Electric racing team: https://electricracing.northeastern.edu/
