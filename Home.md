@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2023-10 https://news.ycombinator.com/item?id=37871907 failed attempt
 - 2023-08 gov.teams.microsoft.us to https://cirosantilli.com/linux-kernel-module-cheat/gdb-step-debug-userland-processes
 - 2023-06 https://github.com/SeanPesce/SELinux-Kernel-Module-Bypass
 - 2023-06 https://seanpesce.blogspot.com/2023/05/bypassing-selinux-with-initmodule.html
