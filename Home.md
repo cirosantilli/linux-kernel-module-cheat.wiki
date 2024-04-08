@@ -14,7 +14,7 @@ Backlinks:
 - 2021-09 https://inside.imgtec.org Welcome to the team, now Chinese owned Imagination Technologies: https://en.wikipedia.org/wiki/Imagination_Technologies
 - 2021-04-27 Sammy Kamkar followed on Twitter and GitHub. Assuming related to this repo, but not sure. https://archive.ph/wip/WNaoL https://archive.ph/wip/j2rIn
 - 2021-04-03 https://twitter.com/cirosantilli/status/1379000106670772229 Andrei Warkentin, VMware employee focused on ARM `Tr1JAWbNVa` 2k followers
-- 2021-04-01 https://github.com/revng/pagebuster used this repo as reference setup. Security people.
+- 2021-04-01 https://github.com/revng/pagebuster used this repo as reference setup. Security people. Also mentioned on their blog post at: https://rev.ng/blog/pagebuster
 - 2021-02-07 https://xakep.ru/2021/02/05/htb-ropetwo-rop/ kernel exploit reproduction on VM, uses VirtualBox but recomments this for QEMU
 - 2021-01-14 https://stackoverflow.com/questions/65710947/qemu-pci-device-fires-forever "QEMU PCI Device fires forever"
 - 2021-01-01 https://twitter.com/dakami/status/1344853681749934080 Dan Kaminsky 90k followers https://t.co/jTz5pY5scE https://en.wikipedia.org/wiki/Dan_Kaminsky security person
