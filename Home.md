@@ -44,6 +44,8 @@ Backlinks:
 - 2019-03: https://hackmd.io/s/BkhVVlHu4 http://archive.is/uSxf6
 - 2019-03-22: https://twitter.com/binitamshah/status/1108674416769187840 60k followers https://t.co/nBUWwtznkb Side effect of https://news.ycombinator.com/item?id=19428700
 - 2019-01-22: https://hackmd.io/QHZIeYFRSvSegWbiwQYL6Q but link removed 2019-01-29.
+- 2019 https://wiki.csie.ncku.edu.tw/User/HexRabbit In Traditional Chinese our Taiwanese friend HexRabbit says:
+  > If I were to say what I gained the most from this semester's courses, it would definitely be: starting to read the Linux kernel source code, And I used the skills and tools I learned from https://github.com/cirosantilli/linux-kernel-module-cheat to single-step through the read and execve syscalls. I finally understood how a program is run in the kernel.
 - 2018-11-28: https://web.archive.org/web/20181126123625/https://news.ycombinator.com peak of 250 unique visitors
 - 2018-10-19: https://rayanfam.com/topics/start-linux-kernel-module-development/ | https://web.archive.org/web/20181102084027/https://rayanfam.com/topics/start-linux-kernel-module-development/
 - 2018-08-14: https://lkml.org/lkml/2018/8/14/774 | https://web.archive.org/web/20180815080500/https://lkml.org/lkml/2018/8/14/774 Upstreaming module init examples to TODO Linux kernel itself? I'm confused, no such evmtests folder in kernel.
